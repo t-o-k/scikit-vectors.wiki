@@ -20,7 +20,7 @@ Link to example files for the library: https://github.com/t-o-k/scikit-vectors_e
 * create_class_Tolerant_Cartesian_3D_Vector
 * create_class_Tolerant_Versatile_Vector
 
-These functions can be used to create classes for n-dimensional vectors.
+These functions can be used to create classes for 2D, 3D and n-dimensional vectors.
 
 
 [[/images/scikit-vectors_class_hierarchy.svg|scikit-vectors class hierarchy]]
