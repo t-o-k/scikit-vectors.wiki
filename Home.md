@@ -35,6 +35,9 @@ These functions can be used to create classes for 2D, 3D and n-dimensional vecto
 * [Using a Cartesian Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Cartesian_Vector_Class.pdf)
 * [Using a Cartesian 2D Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Cartesian_2D_Vector_Class.pdf)
 * [Using a Cartesian 3D Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Cartesian_3D_Vector_Class.pdf)
+* [Using a Tolerant Cartesian Vector Class](https://github.com/t-o-k/scikit-vectors/blob/development/skvectors/doc/Using_a_Tolerant_Cartesian_Vector_Class.pdf)
+* [Using a Tolerant Cartesian 2D Vector Class](https://github.com/t-o-k/scikit-vectors/blob/development/skvectors/doc/Using_a_Tolerant_Cartesian_2D_Vector_Class.pdf)
+* [Using a Tolerant Cartesian 3D Vector Class](https://github.com/t-o-k/scikit-vectors/blob/development/skvectors/doc/Using_a_Tolerant_Cartesian_3D_Vector_Class.pdf)
 
 ### Jupyter notebooks
 
@@ -44,3 +47,6 @@ These functions can be used to create classes for 2D, 3D and n-dimensional vecto
 * [Using a Cartesian Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Cartesian_Vector_Class.ipynb)
 * [Using a Cartesian 2D Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Cartesian_2D_Vector_Class.ipynb)
 * [Using a Cartesian 3D Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Cartesian_3D_Vector_Class.ipynb)
+* [Using a Tolerant Cartesian Vector Class](https://github.com/t-o-k/scikit-vectors/blob/development/skvectors/doc/Using_a_Tolerant_Cartesian_Vector_Class.ipynb)
+* [Using a Tolerant Cartesian 2D Vector Class](https://github.com/t-o-k/scikit-vectors/blob/development/skvectors/doc/Using_a_Tolerant_Cartesian_2D_Vector_Class.ipynb)
+* [Using a Tolerant Cartesian 3D Vector Class](https://github.com/t-o-k/scikit-vectors/blob/development/skvectors/doc/Using_a_Tolerant_Cartesian_3D_Vector_Class.ipynb)
