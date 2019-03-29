@@ -29,12 +29,18 @@ These functions can be used to create classes for 2D, 3D and n-dimensional vecto
 
 ### PDF-files
 
-* [Using a Fundamental Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using%20a%20Fundamental%20Vector%20Class.pdf)
-* [Using a Simple Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using%20a%20Simple%20Vector%20Class.pdf)
-* [Using a Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using%20a%20Vector%20Class.pdf)
+* [Using a Fundamental Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Fundamental_Vector_Class.pdf)
+* [Using a Simple Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Simple_Vector_Class.pdf)
+* [Using a Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Vector_Class.pdf)
+* [Using a Cartesian Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Cartesian_Vector_Class.pdf)
+* [Using a Cartesian 2D Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Cartesian_2D_Vector_Class.pdf)
+* [Using a Cartesian 3D Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Cartesian_3D_Vector_Class.pdf)
 
 ### Jupyter notebooks
 
-* [Using a Fundamental Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using%20a%20Fundamental%20Vector%20Class.ipynb)
-* [Using a Simple Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using%20a%20Simple%20Vector%20Class.ipynb)
-* [Using a Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using%20a%20Vector%20Class.ipynb)
+* [Using a Fundamental Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Fundamental_Vector_Class.ipynb)
+* [Using a Simple Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Simple_Vector_Class.ipynb)
+* [Using a Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Vector_Class.ipynb)
+* [Using a Cartesian Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Cartesian_Vector_Class.ipynb)
+* [Using a Cartesian 2D Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Cartesian_2D_Vector_Class.ipynb)
+* [Using a Cartesian 3D Vector Class](https://github.com/t-o-k/scikit-vectors/blob/master/skvectors/doc/Using_a_Cartesian_3D_Vector_Class.ipynb)
