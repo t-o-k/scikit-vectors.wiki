@@ -25,7 +25,7 @@ These functions can be used to create classes for 2D, 3D and n-dimensional vecto
 
 [[/images/scikit-vectors_class_hierarchy.svg|scikit-vectors class hierarchy]]
 
-Created vector classes in the hierarchy inherits methods and properties from all the classes below them in the diagram above.
+Created vector classes inherits methods and properties from all the classes below them in the hierarchy shown in the diagram above.
 
 ## How to use some of the functions and the vector classes they create
 
