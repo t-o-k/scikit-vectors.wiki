@@ -6,6 +6,8 @@ Link to the library: https://github.com/t-o-k/scikit-vectors
 
 Link to example files for the library: https://github.com/t-o-k/scikit-vectors_examples
 
+![Image created within one of the examples](https://github.com/t-o-k/scikit-vectors_examples/blob/master/images/Trefoil_Knot_Tube.png)
+
 ## Important functions in this library
 
 * create_class_Fundamental_Vector
